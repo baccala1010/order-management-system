@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:order_command;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password: sa
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  sql:
+    init:
+      mode: never
+
+logging:
+  level:
+    root: WARN
+
+event:
+  handler:
+    url: http://localhost:0/mock

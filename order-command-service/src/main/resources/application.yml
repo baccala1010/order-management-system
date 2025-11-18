@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: order-command-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/order_command
+    username: order_user
+    password: order_pass
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+server:
+  port: 8081
+
+event:
+  handler:
+    url: http://localhost:8083/events/orders
+

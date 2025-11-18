@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: order-query-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/order_query
+    username: order_user
+    password: order_pass
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+server:
+  port: 8082
+
+logging:
+  level:
+    root: INFO
+
